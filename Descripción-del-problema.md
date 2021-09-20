@@ -1,1 +1,3 @@
-DP
+Para el desarrollo de este proyecto se debe desarrollar un juego basado en el prestigioso juego de Arcade y Atari, Breakout. Este deberá contar con diferentes tipos de bloques, eventos y funcionalidades con el fin de evitar sesiones repetitivas y lograr un juego disfrutable y entretenido para el usuario final.
+
+Ademas, el juego deberá integrar comunicación entre sockets, por tanto, es necesario dividir la solución, con la finalidad de desarrollar una versión final que cuente con un servidor (que se encargue de la logica del juego) y una GUI (que se encargue de plasmar gráficamente la información proveniente del servidor).
