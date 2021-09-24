@@ -2,7 +2,7 @@
 
 ![](https://media.discordapp.net/attachments/881741871280443422/891095766364483634/AEDI-PI-CrazyBreakout_-_Server.png?width=1116&height=1320)
 
-Click [here](hhttps://media.discordapp.net/attachments/881741871280443422/891095766364483634/AEDI-PI-CrazyBreakout_-_Server.png?width=1116&height=1320) to open image.
+Click [here](https://media.discordapp.net/attachments/881741871280443422/891095766364483634/AEDI-PI-CrazyBreakout_-_Server.png?width=1116&height=1320) to open image.
 
 ***
 
