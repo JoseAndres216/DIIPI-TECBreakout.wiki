@@ -2,7 +2,7 @@
 Para la generacion de la matriz se implemento un algoritmo que genera una matriz vacia, a la cual se le agregan filas paulatinamente, cada vez que se inserta una nueva fila esta es llenada de bloques (Block), con un tipo especifico segun la altura de la fila, ademas, a cada fila se le agregan una cantidad determinada de bloques sorpresa, internos y de profundidad. Cabe resaltar que la generacion de la matriz es aleatoria para cada vez que inicia el juego.
 
 ```c++
-/**
+     /**
      * @brief generates matrix based on given quantities.
      */
     void generateMatrix() {
