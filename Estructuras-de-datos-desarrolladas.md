@@ -152,6 +152,8 @@ public:
 };
 ```
 
+***
+
 ## Matriz
 Esta estructura de datos consiste en una lista de listas, que utiliza la lista doblemente enlazada anteriormente mencionada con el fin de crear una estructura de datos en dos dimensiones. En el caso de este proyecto, fue necesario implementar esta estructura de datos con el fin de generar los bloques que se dibujan en la seccion superior de la interfaz de juego.
 ```c++
