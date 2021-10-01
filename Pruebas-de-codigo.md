@@ -24,27 +24,69 @@ Once in the game, you'll be able to see the blocks in the upper part of the wind
 
 ### Single Blocks:
 
-The single blocks require one hit to be destroyed and they give the player 10 points
+The single blocks require one hit to be destroyed and they give the player 10 points.
 
 ![GIF2](https://user-images.githubusercontent.com/49073376/135569183-30b0e5d9-29a1-4cb1-9216-e7452f71a12c.gif)
 
 ### Double Blocks:
 
-The double blocks require two hits to be destroyed and they give the player 15 points (5 points in the first hit and 10 points in the second hit)
+The double blocks require two hits to be destroyed and they give the player 15 points (5 points in the first hit and 10 points in the second hit).
 
 ![GIF3](https://user-images.githubusercontent.com/49073376/135570099-8caea248-60e0-4853-8285-cf2a59f7c02c.gif)
 
 ### Triple Blocks:
 
-The triple blocks require three hits to be destroyed and they give the player 20 points (5 points in the fisrt hit, 5 points in the second hit and 10 points in the third hit)
+The triple blocks require three hits to be destroyed and they give the player 20 points (5 points in the fisrt hit, 5 points in the second hit and 10 points in the third hit).
 
 ![GIF4](https://user-images.githubusercontent.com/49073376/135571152-1bcad395-0084-46c2-aae8-a575981565e9.gif)
 
-### Intern Blocks:
+### Depth Blocks and Intern Blocks:
 
-The intern blocks are special blocks and the points they give depend on the ball depth, if they are hit by a ball using depth they will give the player 30 points, otherwise they will give the player only 10 points
+The depth blocks are special blocks, they don't give the player any point or get destroyed neither, but they will increase the ball depth in one depth point per hit.
 
-![GIF4](https://user-images.githubusercontent.com/49073376/135571152-1bcad395-0084-46c2-aae8-a575981565e9.gif)
+The intern blocks are special blocks and the points they give depend on the ball depth, if they are hit by a ball using depth they will give the player 30 points, otherwise they will give the player only 10 points.
+
+![GIF5](https://user-images.githubusercontent.com/49073376/135572756-a004a109-3dbd-4ac5-8cbc-0a3e99b53c67.gif)
+
+### Surprise Blocks:
+
+The surprise blocks are very special blocks, they don't give the player any point by themselves, but they can play a random surprise event, they will be fully explained in the next part.
+
+***
+
+## Surprises
+
+### Increase Bar Size
+
+
+
+### Decrease Bar Size
+
+
+
+### Increase Ball Speed
+
+
+
+### Decrease Ball Speed
+
+
+
+### Increase Player Lives
+
+
+
+### Decrease Player Lives
+
+
+
+### Increase Player Points
+
+
+
+### Decrease Player Points
+
+
 
 ***
 
