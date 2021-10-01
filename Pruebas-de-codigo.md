@@ -30,9 +30,9 @@ The single blocks require one hit to be destroyed and they give the player 10 po
 
 ### Double Blocks:
 
-The double blocks require two hits to be destroyed and they give the player 15 points
+The double blocks require two hits to be destroyed and they give the player 15 points (5 points in the first hit and 10 points in the second hit)
 
-![GIF2](https://user-images.githubusercontent.com/49073376/135569183-30b0e5d9-29a1-4cb1-9216-e7452f71a12c.gif)
+![GIF3](https://user-images.githubusercontent.com/49073376/135570099-8caea248-60e0-4853-8285-cf2a59f7c02c.gif)
 
 ### Triple Blocks:
 
