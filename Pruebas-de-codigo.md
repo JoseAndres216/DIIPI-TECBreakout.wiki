@@ -4,7 +4,7 @@
 
 ***
 
-## How to play?
+# How to play?
 
 Breakout is a simple game that counts with a server-client socket connection to work:
 
@@ -14,11 +14,13 @@ The logic is not complicated, you have different kind of blocks, a bar and a bal
 
 ![](https://media.discordapp.net/attachments/761075449547063297/893361138086076478/Captura_de_pantalla_de_2021-09-30_22-57-40.png?width=1173&height=660)
 
-Once in the game, you'll be able to see the blocks in the upper part of the window, the ball and the bar that will moves according to your mouse movement:
+Once in the game, you'll be able to see the blocks in the upper part of the window, the ball and the bar that will moves according to the mouse movement:
 
 ![GIF1](https://user-images.githubusercontent.com/49073376/135568263-7b3db647-9b71-408b-9134-d84c0e76d4aa.gif)
 
 ***
+
+# Game Elements
 
 ## Blocks
 
@@ -58,11 +60,11 @@ The surprise blocks are very special blocks, they don't give the player any poin
 
 ### Increase Bar Size
 
-
+![GIF10](https://user-images.githubusercontent.com/49073376/135586260-1b961f35-e658-4be3-ad6b-fa9a01d35e4e.gif)
 
 ### Decrease Bar Size
 
-
+![GIF9](https://user-images.githubusercontent.com/49073376/135584960-786df988-3763-405d-9090-cf58141f1b17.gif)
 
 ### Increase Ball Speed
 
@@ -70,23 +72,57 @@ The surprise blocks are very special blocks, they don't give the player any poin
 
 ### Decrease Ball Speed
 
-
+![GIF7](https://user-images.githubusercontent.com/49073376/135583550-79a1452b-4ce9-474e-a01d-22e217cc9a8e.gif)
 
 ### Increase Player Lives
 
-
+![GIF11](https://user-images.githubusercontent.com/49073376/135587078-ade093ac-49fc-48b2-ba94-d3e271bedf6d.gif)
 
 ### Decrease Player Lives
 
-
+![GIF12](https://user-images.githubusercontent.com/49073376/135588531-545865dd-864b-4d15-9801-5107eb7d2241.gif)
 
 ### Increase Player Points
 
-
+![GIF6](https://user-images.githubusercontent.com/49073376/135574713-0865fefa-2d93-466e-9563-5fa17de3fe39.gif)
 
 ### Decrease Player Points
 
+![GIF8](https://user-images.githubusercontent.com/49073376/135584111-15f5cae4-4897-4019-8bb5-b13cec7c4e77.gif)
 
+***
+
+## Bar
+
+The player will count with a bar that moves according to the mouse movements and it can increase or decrease it's size with different events according to surprises, points, etc.
+
+![GIF13](https://user-images.githubusercontent.com/49073376/135589281-86ff5552-7fa5-4343-8b2e-66fcf020d37d.gif)
+
+Besides, in case the bar decreases it's size at the point of dissapear, the game will be over.
+
+
+
+***
+
+## Ball
+
+The player will also have a ball that can hit and break the blocks, this ball can increase it's speed according to how many times it hits the bar
+
+
+
+If the player lose a ball it will decrease the player's lives and the size of the bar, making the game more difficult.
+
+
+
+***
+
+# When does the game end?
+
+If the player breaks all the blocks in the upper part of the window (except depth blocks), the player will win the game.
+
+
+
+Otherwise, if the player loses all the lives or makes the bar dissapear, the game will be over.
 
 ***
 
