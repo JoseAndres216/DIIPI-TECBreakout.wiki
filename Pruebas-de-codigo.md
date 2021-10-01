@@ -16,7 +16,17 @@ The logic is not complicated, you have different kind of blocks, a bar and a bal
 
 Once in the game, you'll be able to see the blocks in the upper part of the window, the ball and the bar that will moves according to your mouse movement:
 
-![]()
+![GIF1](https://user-images.githubusercontent.com/49073376/135568263-7b3db647-9b71-408b-9134-d84c0e76d4aa.gif)
+
+***
+
+## Blocks
+
+### Single Blocks:
+
+The single blocks require one hit to be destroyed and they give the player 10 points
+
+
 
 ***
 
