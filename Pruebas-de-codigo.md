@@ -106,7 +106,7 @@ Besides, in case the bar decreases it's size at the point of dissapear, the game
 
 ## Ball
 
-The player will also have a ball that can hit and break the blocks, this ball can increase it's speed according to how many times it hits the bar
+The player will also have a ball that can hit and break the blocks, this ball can increase it's speed according to how many times it hits the bar.
 
 ![GIF14](https://user-images.githubusercontent.com/49073376/135603111-73514a36-4ac0-4eb0-9663-1e8f2de69b43.gif)
 
@@ -131,8 +131,13 @@ Otherwise, if the player loses all the lives or makes the bar dissapear, the gam
 # Link for the complete test videos
 
 Click [here](https://youtu.be/qTcNH3Y_Ilc) to see a the test video I.
+
 Click [here](hhttps://youtu.be/3KyiME5lGMs) to see a the test video II.
+
 Click [here](https://youtu.be/RXWrRR1_gDI) to see a the test video III.
+
 Click [here](https://youtu.be/wA7RAkvwvyA) to see a the test video IV.
+
 Click [here](https://youtu.be/4XmHu4YNkRI) to see a the test video V.
+
 Click [here](https://youtu.be/DpG5hT7wzno) to see a the test video VI.
