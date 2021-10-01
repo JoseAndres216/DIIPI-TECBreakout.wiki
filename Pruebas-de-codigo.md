@@ -98,7 +98,11 @@ The player will count with a bar that moves according to the mouse movements and
 
 ![GIF13](https://user-images.githubusercontent.com/49073376/135589281-86ff5552-7fa5-4343-8b2e-66fcf020d37d.gif)
 
-Besides, in case the bar decreases it's size at the point of dissapear, the game will be over.
+Besides, the player will be able to rotate the bar, in order to "shot" the ball in a determinated direction, increasing it's speed.
+
+![GIF20](https://user-images.githubusercontent.com/49073376/135693139-a52beb5f-ab58-4b47-821d-af155e5f4acf.gif)
+
+Finally, in case the bar decreases it's size at the point of dissapear, the game will be over.
 
 ![GIF16](https://user-images.githubusercontent.com/49073376/135602595-4c990ae0-5189-4ce8-8335-137c357e9b43.gif)
 
