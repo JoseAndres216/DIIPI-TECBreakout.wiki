@@ -68,7 +68,7 @@ The surprise blocks are very special blocks, they don't give the player any poin
 
 ### Increase Ball Speed
 
-
+![GIF15](https://user-images.githubusercontent.com/49073376/135601376-dac21164-e99d-42f8-bfc6-48926d2cda73.gif)
 
 ### Decrease Ball Speed
 
@@ -100,7 +100,7 @@ The player will count with a bar that moves according to the mouse movements and
 
 Besides, in case the bar decreases it's size at the point of dissapear, the game will be over.
 
-
+![GIF16](https://user-images.githubusercontent.com/49073376/135602595-4c990ae0-5189-4ce8-8335-137c357e9b43.gif)
 
 ***
 
@@ -108,11 +108,11 @@ Besides, in case the bar decreases it's size at the point of dissapear, the game
 
 The player will also have a ball that can hit and break the blocks, this ball can increase it's speed according to how many times it hits the bar
 
-
+![GIF14](https://user-images.githubusercontent.com/49073376/135603111-73514a36-4ac0-4eb0-9663-1e8f2de69b43.gif)
 
 If the player lose a ball it will decrease the player's lives and the size of the bar, making the game more difficult.
 
-
+![GIF18](https://user-images.githubusercontent.com/49073376/135604060-7b25dffd-d400-49d8-b708-95ead4ee0ce0.gif)
 
 ***
 
@@ -120,12 +120,19 @@ If the player lose a ball it will decrease the player's lives and the size of th
 
 If the player breaks all the blocks in the upper part of the window (except depth blocks), the player will win the game.
 
-
+![GIF17](https://user-images.githubusercontent.com/49073376/135603418-1ec40c14-1556-44b5-acff-1c264f08ea27.gif)
 
 Otherwise, if the player loses all the lives or makes the bar dissapear, the game will be over.
 
+![GIF19](https://user-images.githubusercontent.com/49073376/135604624-8bf07f11-05c5-4cac-b94b-95110c30ad3a.gif)
+
 ***
 
-## Link for the complete test videos
+# Link for the complete test videos
 
-Click [here](https://youtu.be/qTcNH3Y_Ilc) to see a test video.
+Click [here](https://youtu.be/qTcNH3Y_Ilc) to see a the test video I.
+Click [here](hhttps://youtu.be/3KyiME5lGMs) to see a the test video II.
+Click [here](https://youtu.be/RXWrRR1_gDI) to see a the test video III.
+Click [here](https://youtu.be/wA7RAkvwvyA) to see a the test video IV.
+Click [here](https://youtu.be/4XmHu4YNkRI) to see a the test video V.
+Click [here](https://youtu.be/DpG5hT7wzno) to see a the test video VI.
