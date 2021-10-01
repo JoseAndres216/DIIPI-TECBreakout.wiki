@@ -132,7 +132,7 @@ Otherwise, if the player loses all the lives or makes the bar dissapear, the gam
 
 Click [here](https://youtu.be/qTcNH3Y_Ilc) to see a the test video I.
 
-Click [here](hhttps://youtu.be/3KyiME5lGMs) to see a the test video II.
+Click [here](https://youtu.be/3KyiME5lGMs) to see a the test video II.
 
 Click [here](https://youtu.be/RXWrRR1_gDI) to see a the test video III.
 
