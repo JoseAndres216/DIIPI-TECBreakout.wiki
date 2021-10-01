@@ -134,14 +134,14 @@ Otherwise, if the player loses all the lives or makes the bar dissapear, the gam
 
 # Link for the complete test videos
 
-Click [here](https://youtu.be/qTcNH3Y_Ilc) to see a the test video I.
+Click [here](https://youtu.be/3KyiME5lGMs) to see a the test video I.
 
-Click [here](https://youtu.be/3KyiME5lGMs) to see a the test video II.
+Click [here](https://youtu.be/RXWrRR1_gDI) to see a the test video II.
 
-Click [here](https://youtu.be/RXWrRR1_gDI) to see a the test video III.
+Click [here](https://youtu.be/wA7RAkvwvyA) to see a the test video III.
 
-Click [here](https://youtu.be/wA7RAkvwvyA) to see a the test video IV.
+Click [here](https://youtu.be/4XmHu4YNkRI) to see a the test video IV.
 
-Click [here](https://youtu.be/4XmHu4YNkRI) to see a the test video V.
+Click [here](https://youtu.be/DpG5hT7wzno) to see a the test video V.
 
-Click [here](https://youtu.be/DpG5hT7wzno) to see a the test video VI.
+Click [here](https://youtu.be/H-8Pkp1vpm8) to see a the test video VI.
