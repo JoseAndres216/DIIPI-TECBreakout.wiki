@@ -26,7 +26,19 @@ Once in the game, you'll be able to see the blocks in the upper part of the wind
 
 The single blocks require one hit to be destroyed and they give the player 10 points
 
+![GIF2](https://user-images.githubusercontent.com/49073376/135569183-30b0e5d9-29a1-4cb1-9216-e7452f71a12c.gif)
 
+### Double Blocks:
+
+The double blocks require two hits to be destroyed and they give the player 15 points
+
+![GIF2](https://user-images.githubusercontent.com/49073376/135569183-30b0e5d9-29a1-4cb1-9216-e7452f71a12c.gif)
+
+### Triple Blocks:
+
+The triple blocks require three hits to be destroyed and they give the player 20 points
+
+![GIF2](https://user-images.githubusercontent.com/49073376/135569183-30b0e5d9-29a1-4cb1-9216-e7452f71a12c.gif)
 
 ***
 
