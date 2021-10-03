@@ -58,14 +58,6 @@ The surprise blocks are very special blocks, they don't give the player any poin
 
 ## Surprises
 
-### Increase Bar Size
-
-![GIF10](https://user-images.githubusercontent.com/49073376/135586260-1b961f35-e658-4be3-ad6b-fa9a01d35e4e.gif)
-
-### Decrease Bar Size
-
-![GIF9](https://user-images.githubusercontent.com/49073376/135584960-786df988-3763-405d-9090-cf58141f1b17.gif)
-
 ### Increase Ball Speed
 
 ![GIF15](https://user-images.githubusercontent.com/49073376/135601376-dac21164-e99d-42f8-bfc6-48926d2cda73.gif)
@@ -73,6 +65,14 @@ The surprise blocks are very special blocks, they don't give the player any poin
 ### Decrease Ball Speed
 
 ![GIF7](https://user-images.githubusercontent.com/49073376/135583550-79a1452b-4ce9-474e-a01d-22e217cc9a8e.gif)
+
+### Increase Bar Size
+
+![GIF10](https://user-images.githubusercontent.com/49073376/135586260-1b961f35-e658-4be3-ad6b-fa9a01d35e4e.gif)
+
+### Decrease Bar Size
+
+![GIF9](https://user-images.githubusercontent.com/49073376/135584960-786df988-3763-405d-9090-cf58141f1b17.gif)
 
 ### Increase Player Lives
 
