@@ -98,7 +98,7 @@ The player will count with a bar that moves according to the mouse movements and
 
 ![GIF13](https://user-images.githubusercontent.com/49073376/135589281-86ff5552-7fa5-4343-8b2e-66fcf020d37d.gif)
 
-Besides, the player will be able to rotate the bar, in order to "shot" the ball in a determinated direction, increasing it's speed.
+Besides, the player will be able to rotate the bar, in order to "shot" the ball in a determinated direction, increasing the ball speed.
 
 ![GIF20](https://user-images.githubusercontent.com/49073376/135693139-a52beb5f-ab58-4b47-821d-af155e5f4acf.gif)
 
